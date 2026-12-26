@@ -65,4 +65,4 @@
 
 ## Geliştirici
 
-**Edanur Köroğlu** — Yazılım Mühendisliği
+**Edanur Köroğlu**
